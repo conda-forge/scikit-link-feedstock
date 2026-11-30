@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: scikit-link
-  version: "0.1.0"
+  version: "0.2.0"
   # scikit-link needs Python >=3.12, above the conda-forge wide default.
   python_min: "3.12"
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/scikit_link-${{ version }}.tar.gz
-  sha256: e6b4b2550daf70a8d08ed2ff707a2c61a3bcc738bc5d200b7fd934366b61375c
+  sha256: 3f733152b0c3a1ee5734936a29852db2733839584c8a26d72f8aa1d0b6d54fb2
 
 build:
   number: 0
